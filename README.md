@@ -9,7 +9,7 @@ Membres du groupe :
 
 Identifiants GitHub :
 - edmond-raffoul-epf
-- [identifiant B]
+- elsa1803
 - [identifiant C]
 
 JDK utilisé :
