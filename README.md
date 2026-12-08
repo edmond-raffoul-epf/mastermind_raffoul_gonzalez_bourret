@@ -1,4 +1,4 @@
-# Super Puissance 4
+# Mastermind
 
 Projet Java réalisé dans le cadre du cours de CPO à l'EPF.
 
@@ -10,10 +10,8 @@ Membres du groupe :
 Identifiants GitHub :
 - edmond-raffoul-epf
 - elsa1803
-- [identifiant C]
+- hortense-bourret
 
-JDK utilisé :
-[Version de votre JDK]
 
 Lancement :
 Lancer MainConsole pour jouer en console.
