@@ -10,8 +10,7 @@ Membres du groupe :
 Identifiants GitHub :
 - edmond-raffoul-epf
 - elsa1803
-- hortense-bourret
-
+- hortense577
 
 Lancement :
 Lancer MainConsole pour jouer en console.
