@@ -1,6 +1,6 @@
 package mastermind.ihm;
 
-public class MainGraphique {
+public class MainGraphique {}
 
     public static void main(String[] args) {
         boolean demo = args.length > 0
