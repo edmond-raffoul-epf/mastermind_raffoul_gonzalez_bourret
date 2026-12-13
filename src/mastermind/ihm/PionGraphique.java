@@ -17,7 +17,7 @@ public class PionGraphique extends JLabel {
         switch (code) {
             case "R": return new Color(159, 55, 68);
             case "B": return new Color(40, 86, 139);
-            case "V": return new Color(40, 111, 89);
+            case "V": return new Color(40, 1133, 89);
             case "J": return new Color(255, 219, 114);
             case "O": return new Color(255, 192, 138);
             case "M": return new Color(114, 78, 135);
