@@ -27,7 +27,7 @@ public class MainConsole {
     public static void afficherPlateau(Partie partie) {
         System.out.printf("%-6s %-12s %-3s %-3s%n", "Essai", "Proposition", "BP", "MP");
         for (int i = 0; i < Partie.MAX_ESSAIS; i++) {
-            afficherLigne(i + 1, i < partie.getNombreEssais() ? partie.getEssai(i) : null);
+            afficherLigne(i + 1, i < partie.getNombreEssais() ? partie.getEssai(i) : null)
         }
     }
 
