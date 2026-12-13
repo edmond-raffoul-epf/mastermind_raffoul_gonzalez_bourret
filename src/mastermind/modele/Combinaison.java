@@ -5,8 +5,8 @@ import java.util.Random;
 /** Quatre pions ordonnés. Valeur immuable : attributs private final. */
 public class Combinaison {
 
-public static final String cOULEURS = "RBVJOM";
-   private final String code:
+public static final String COULEURS = "RBVJOM";
+   private final String code;
 
     /** Précondition : quatre codes déjà normalisés et valides. */
     public Combinaison(String code) {
