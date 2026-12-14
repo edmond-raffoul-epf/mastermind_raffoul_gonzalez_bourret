@@ -54,6 +54,6 @@ public class Partie {
         if (!estTerminee()) {
             return "? ? ? ?";
         }
-        return secret.getCode()
+        return secret.getCode();
     }
 }
