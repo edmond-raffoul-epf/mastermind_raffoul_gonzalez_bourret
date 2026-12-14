@@ -13,6 +13,7 @@ public class MainConsole {
         StringBuilder prop = new StringBuilder();
         String bp = "-";
         String mp = "-";
+        
         for (int i = 0; i < 4; i++) {
             prop.append(essai == null ? "." : essai.getProposition().couleurA(i));
             if (i < 3) prop.append(' ');
